@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage your saved Kyoto attractions and personal itinerary list.">
+  <title>Kyoto Compass | Favourites &amp; My Places</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kyoto Compass</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" data-nav-menu>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="attractions.html">Attractions</a></li>
+          <li><a class="nav-link" href="favourites.html" aria-current="page">Favourites <span class="fav-badge" data-fav-count>0</span></a></li>
+          <li><a class="nav-link" href="about.html">About Kyoto</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>My Saved Places</h1>
+      </div>
+
+      <div class="stats-bar" aria-live="polite">
+        <p><strong>Total Saved Attractions:</strong> <span data-fav-count>0</span></p>
+        <a class="btn btn-secondary" href="attractions.html">+ Add More Places</a>
+      </div>
+
+      <div class="cards-grid" data-favourites-grid></div>
+
+      <div class="info-box" data-fav-empty hidden>
+        <h2>No saved attractions yet</h2>
+        <p>Browse our Kyoto attractions list and click "Add to Favourites" to save places here.</p>
+        <a class="btn btn-primary" href="attractions.html">Browse Attractions</a>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" data-detail-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <div>
+          <span class="tag" data-modal-category>Category</span>
+          <h2 id="modal-title" data-modal-title>Attraction Title</h2>
+        </div>
+        <button type="button" class="close-btn" data-modal-close aria-label="Close details">Close</button>
+      </div>
+      <p data-modal-desc></p>
+      <ul class="detail-list">
+        <li><strong>Opening Hours:</strong> <span data-modal-hours></span></li>
+        <li><strong>Best Time to Visit:</strong> <span data-modal-best></span></li>
+        <li><strong>Admission:</strong> <span data-modal-entry></span></li>
+        <li><strong>Visitor Tip:</strong> <span data-modal-tip></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kyoto Compass City Guide.</p>
+      <p><a href="index.html">Home</a> &bull; <a href="attractions.html">Attractions</a> &bull; <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

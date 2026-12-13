@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send a travel question or feedback to the Kyoto Compass City Guide team.">
+  <title>Kyoto Compass | Contact</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kyoto Compass</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" data-nav-menu>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="attractions.html">Attractions</a></li>
+          <li><a class="nav-link" href="favourites.html">Favourites <span class="fav-badge" data-fav-count>0</span></a></li>
+          <li><a class="nav-link" href="about.html">About Kyoto</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Visitor Enquiry Form</h1>
+        <p>Have a question about visiting Kyoto or suggesting a landmark? Send us a message below.</p>
+      </div>
+
+      <div class="info-box">
+        <form class="form-grid" data-contact-form novalidate>
+          <div class="form-group">
+            <label for="full-name">Full Name *</label>
+            <input id="full-name" name="full-name" class="form-control" type="text" required placeholder="e.g., Sara Ahmed">
+            <div class="error-msg" data-error-for="full-name" aria-live="polite"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input id="email" name="email" class="form-control" type="email" required placeholder="e.g., sara@example.com">
+            <div class="error-msg" data-error-for="email" aria-live="polite"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Enquiry Topic</label>
+            <select id="topic" name="topic" class="form-control">
+              <option value="itinerary">Itinerary Advice</option>
+              <option value="attraction">Suggest an Attraction</option>
+              <option value="accessibility">Accessibility Question</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message" class="form-control" rows="4" required placeholder="Write at least 10 characters..."></textarea>
+            <div class="error-msg" data-error-for="message" aria-live="polite"></div>
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn-primary">Send Enquiry</button>
+          </div>
+        </form>
+
+        <div class="success-banner" data-form-success hidden role="status"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kyoto Compass City Guide.</p>
+      <p><a href="index.html">Home</a> &bull; <a href="attractions.html">Attractions</a> &bull; <a href="about.html">About Kyoto</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

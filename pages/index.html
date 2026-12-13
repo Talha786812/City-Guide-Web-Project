@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Kyoto's shrines, bamboo groves, markets, and cultural spots with an interactive mobile-first city guide.">
+  <meta property="og:title" content="Kyoto Compass — City Guide">
+  <meta property="og:description" content="Discover Kyoto's top landmarks, filter attractions, and save your favourite places.">
+  <title>Kyoto Compass | Home</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kyoto Compass</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" data-nav-menu>
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="attractions.html">Attractions</a></li>
+          <li><a class="nav-link" href="favourites.html">Favourites <span class="fav-badge" data-fav-count>0</span></a></li>
+          <li><a class="nav-link" href="about.html">About Kyoto</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <span class="hero-eyebrow">Curated City Guide • Kyoto</span>
+            <h1 id="hero-heading">Timeless Traditions &amp; Quiet Wonders in Kyoto</h1>
+            <p>Discover iconic shrines, tranquil bamboo paths, vibrant food markets, and neighbourhood stories designed for easy trip planning.</p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="attractions.html">Explore All Attractions</a>
+              <a class="btn btn-secondary" href="about.html">About Kyoto</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80" alt="Traditional wooden architecture and evening lanterns in Kyoto">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-heading">Featured Attractions</h2>
+          <a class="btn btn-secondary" href="attractions.html">View All 6+ Places</a>
+        </div>
+        <div class="cards-grid" data-featured-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" data-detail-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <div>
+          <span class="tag" data-modal-category>Category</span>
+          <h2 id="modal-title" data-modal-title>Attraction Title</h2>
+        </div>
+        <button type="button" class="close-btn" data-modal-close aria-label="Close details">Close</button>
+      </div>
+      <p data-modal-desc></p>
+      <ul class="detail-list">
+        <li><strong>Opening Hours:</strong> <span data-modal-hours></span></li>
+        <li><strong>Best Time to Visit:</strong> <span data-modal-best></span></li>
+        <li><strong>Admission:</strong> <span data-modal-entry></span></li>
+        <li><strong>Visitor Tip:</strong> <span data-modal-tip></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kyoto Compass City Guide. Built with pure HTML5, CSS3 &amp; Vanilla JS.</p>
+      <p><a href="attractions.html">Attractions</a> &bull; <a href="favourites.html">My Places</a> &bull; <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
